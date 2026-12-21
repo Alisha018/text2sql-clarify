@@ -1,0 +1,6 @@
+
+ollama
+sqlglot
+pydantic
+streamlit
+pytest
